@@ -32,7 +32,7 @@ Soy un desarrollador de software. He trabajado con tecnologías como React, Java
 * **Desarrollando:** APIs RESTful y sistemas completos con Python, Laravel y FastAPI.
 * **Aprendiendo:** Nuevas tecnologías y nuevos lenguajes de programacion.
 * **Código abierto:** Compartiendo mis proyectos y portafolio en GitHub.
-* **Pregúntame sobre:** Python, Laravel, bases de datos, desarrollo web y Tailwind CSS.
+* **Pregúntame sobre:** Python, Laravel, React, Angular, bases de datos, desarrollo web y Tailwind CSS.
 
 ---
 
