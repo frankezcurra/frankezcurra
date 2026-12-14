@@ -2,7 +2,7 @@
 
 Soy un desarrollador de software. He trabajado con tecnologías como React, JavaScript, Node.js y MySQL.
 
-📍 Ayacucho, Perú | 💻 Desarrollador Full Stack | 🚀 Creando soluciones web y APIs
+📍 Lima, Perú | 💻 Desarrollador Full Stack | 🚀 Creando soluciones web y APIs
 
 ![Profile views](https://komarev.com/ghpvc/?username=frnkezcurra&label=Profile%20views&color=0e75b6&style=flat)
 
