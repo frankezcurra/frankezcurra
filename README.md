@@ -1,4 +1,4 @@
-# Hola, soy Frank 👋
+# Hola, soy Frank 
 
 📍 Ayacucho, Perú | 💻 Desarrollador Full Stack | 🚀 Creando soluciones web y APIs
 
@@ -26,7 +26,7 @@
 ## 🛠️ Lo que estoy haciendo
 
 * **Desarrollando:** APIs RESTful y sistemas completos con Python, Laravel y FastAPI.
-* **Aprendiendo:** Ingeniería de Software con IA en SENATI.
+* **Aprendiendo:** Nuevas tecnologías y nuevos lenguajes de programacion.
 * **Código abierto:** Compartiendo mis proyectos y portafolio en GitHub.
 * **Pregúntame sobre:** Python, Laravel, bases de datos, desarrollo web y Tailwind CSS.
 
