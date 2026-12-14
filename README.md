@@ -1,18 +1,22 @@
-# Hola, soy Frank 
+# Hola, soy Frank Angel
 
-📍 Ayacucho, Perú | 💻 Desarrollador Full Stack | 🚀 Creando soluciones web y APIs
+Soy un desarrollador de software. He trabajado con tecnologías como React, JavaScript, Node.js y MySQL.
 
-![Profile views](https://komarev.com/ghpvc/?username=frankezcurra&color=blue&style=flat-square)
+📍 Ayacucho, Perú 🇵🇪 | 💻 Desarrollador Full Stack | 🚀 Creando soluciones web y APIs
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Profile views](https://komarev.com/ghpvc/?username=frnkezcurra&label=Profile%20views&color=0e75b6&style=flat)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
 
 > Desarrollador de software enfocado en Python, Laravel y desarrollo web. Construyo APIs RESTful, modelo bases de datos y desarrollo aplicaciones completas, desde el backend hasta la interfaz de usuario.
-
 ---
 
 ## 🚀 Mis mejores repositorios
