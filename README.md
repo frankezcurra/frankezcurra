@@ -1,4 +1,4 @@
-# Hola, soy Frank Angel 👋
+# Hola, soy Frank Angel 
 
 **Desarrollador Full Stack | Creando soluciones web y APIs.**
 
@@ -6,7 +6,7 @@
 
 ![Profile views](https://komarev.com/ghpvc/?username=frnkezcurra&label=Profile%20views&color=0e75b6&style=flat)
 
-## 🛠️ Tecnologías
+## Tecnologías que domino
 
 | Frontend | Backend | Bases de Datos | Herramientas |
 | :---: | :---: | :---: | :---: |
