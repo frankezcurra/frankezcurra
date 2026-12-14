@@ -1,20 +1,20 @@
-# Hola, soy Frank Angel
+# Hola, soy Frank Angel 👋
 
-Soy un desarrollador de software. He trabajado con tecnologías como React, JavaScript, Node.js y MySQL.
+**Desarrollador Full Stack | Creando soluciones web y APIs.**
 
-📍 Lima, Perú | 💻 Desarrollador Full Stack | Creando soluciones web y APIs.
+📍 Lima, Perú | 💻 Enfocado en Python, Laravel y desarrollo web.
 
 ![Profile views](https://komarev.com/ghpvc/?username=frnkezcurra&label=Profile%20views&color=0e75b6&style=flat)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+> Construyo APIs RESTful, modelo bases de datos y desarrollo aplicaciones completas, desde el backend hasta la interfaz de usuario.
+
+## 🛠️ Tecnologías
+
+| Frontend | Backend | Bases de Datos | Herramientas |
+| :---: | :---: | :---: | :---: |
+| ![React](https://skillicons.dev/icons?i=react) | ![Python](https://skillicons.dev/icons?i=python) | ![MySQL](https://skillicons.dev/icons?i=mysql) | ![Git](https://skillicons.dev/icons?i=git) |
+| ![JavaScript](https://skillicons.dev/icons?i=js) | ![Laravel](https://skillicons.dev/icons?i=laravel) | ![SQLite](https://skillicons.dev/icons?i=sqlite) | ![Tailwind](https://skillicons.dev/icons?i=tailwind) |
+| ![Tailwind](https://skillicons.dev/icons?i=tailwind) | ![Node.js](https://skillicons.dev/icons?i=nodejs) | | ![FastAPI](https://skillicons.dev/icons?i=fastapi) |
 
 > Desarrollador de software enfocado en Python, Laravel y desarrollo web. Construyo APIs RESTful, modelo bases de datos y desarrollo aplicaciones completas, desde el backend hasta la interfaz de usuario.
 ---
