@@ -1,6 +1,6 @@
 # Hola, soy Frank
 
-💻 Desarrollador Full Stack | 📍 Lima, Perú | 🚀 Creando soluciones web y APIs
+💻 Desarrollador Full Stack | 📍 Ayacucho, Perú | 🚀 Creando soluciones web y APIs
 
 ![Profile views](https://komarev.com/ghpvc/?username=frankezcurra&color=blue)
 
