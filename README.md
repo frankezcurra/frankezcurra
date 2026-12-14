@@ -16,7 +16,6 @@
 | ![JavaScript](https://skillicons.dev/icons?i=js) | ![Laravel](https://skillicons.dev/icons?i=laravel) | ![SQLite](https://skillicons.dev/icons?i=sqlite) | ![Tailwind](https://skillicons.dev/icons?i=tailwind) |
 | ![Tailwind](https://skillicons.dev/icons?i=tailwind) | ![Node.js](https://skillicons.dev/icons?i=nodejs) | | ![FastAPI](https://skillicons.dev/icons?i=fastapi) |
 
-> Desarrollador de software enfocado en Python, Laravel y desarrollo web. Construyo APIs RESTful, modelo bases de datos y desarrollo aplicaciones completas, desde el backend hasta la interfaz de usuario.
 ---
 
 ## 🚀 Mis mejores repositorios
