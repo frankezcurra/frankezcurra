@@ -6,8 +6,6 @@
 
 ![Profile views](https://komarev.com/ghpvc/?username=frnkezcurra&label=Profile%20views&color=0e75b6&style=flat)
 
-> Construyo APIs RESTful, modelo bases de datos y desarrollo aplicaciones completas, desde el backend hasta la interfaz de usuario.
-
 ## 🛠️ Tecnologías
 
 | Frontend | Backend | Bases de Datos | Herramientas |
