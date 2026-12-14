@@ -15,7 +15,7 @@
 
 ---
 
-## 🚀 Los mejores repositorios
+## 🚀 Mis mejores repositorios
 
 * [**Portafolio Web Personal**](https://github.com/frankezcurra/frankezcurra.github.io) - Mi portafolio personal con animaciones y diseño moderno
 * [**Sistema de Garaje - Arzobispado de Ayacucho**](URL_DEL_REPO) - Sistema de gestión de estacionamiento en Python con interfaz gráfica
