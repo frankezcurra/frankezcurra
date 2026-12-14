@@ -25,7 +25,7 @@
 ## 🛠️ Lo que estoy haciendo
 
 * **Desarrollando:** APIs RESTful y sistemas completos con Python, Laravel y FastAPI
-* **Aprendiendo:** Ingeniería de Software con IA en SENATI
+* **Aprendiendo:** Nuevos lenguajes de programación y nuevas tecnologías con IA
 * **Pregúntame sobre:** Python, Laravel, bases de datos, desarrollo web
 
 ---
