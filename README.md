@@ -30,9 +30,14 @@
 
 ---
 
+---
+
 ## 📫 Conéctate conmigo
 
 [![GitHub](https://img.shields.io/badge/GitHub-frankezcurra-181717?style=for-the-badge&logo=github)](https://github.com/frankezcurra)
+[![X (Twitter)](https://img.shields.io/badge/X-frank__ezcurra-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/frank_ezcurra)
+[![Facebook](https://img.shields.io/badge/Facebook-virgo.pe.peru-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/virgo.pe.peru)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Frank_Ezcurra-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/frank-ezcurra-bendezu-7544a826b/)
 <!--
 **frankezcurra/frankezcurra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
