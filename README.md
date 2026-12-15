@@ -4,7 +4,9 @@
 **Desarrollador Full Stack | Creando soluciones web y APIs.**
 
 
-📍 Lima, Perú | 💻 Enfocado en Python, Laravel y desarrollo web.
+📍 Lima, Perú
+
+💻 Enfocado en Python, backend y desarrollo web.
 
 [![Profile views](https://komarev.com/ghpvc/?username=frankzecurra&label=Profile%20views&color=0e75b6&style=flat)](https://github.com/frankzecurra)
 
