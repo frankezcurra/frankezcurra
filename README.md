@@ -59,7 +59,7 @@
 
 ---
 
-## 🛠️ Lo que estoy haciendo
+## Lo que estoy haciendo
 
 * **Desarrollando:** APIs RESTful y sistemas completos con Python, Laravel y FastAPI.
 * **Aprendiendo:** Nuevas tecnologías y nuevos lenguajes de programación.
