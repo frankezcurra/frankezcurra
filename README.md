@@ -3,7 +3,7 @@
 # Hola, soy Frank Angel Ezcurra Bendezu 👋
 **Desarrollador Full Stack | Creando soluciones web y APIs.**
 
-📍 Ayacucho, Perú
+📍 Lima, Perú
 
 💻 Enfocado en **Python**, **backend** y **desarrollo web**.
 
