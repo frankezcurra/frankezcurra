@@ -1,7 +1,6 @@
 <div align="center">
 
-# ¡Hola! Soy Frank Angel Ezcurra 👋
-
+# Hola Soy Frank Angel 
 **Desarrollador Full Stack | Creando soluciones web y APIs.**
 📍 Lima, Perú | 💻 Enfocado en Python, Laravel y desarrollo web.
 
