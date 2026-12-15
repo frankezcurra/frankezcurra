@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hola, soy Frank Angel Ezcurra Bendezu 👋
+# Hola, soy Frank Angel 
 **Desarrollador Full Stack | Creando soluciones web y APIs.**
 
 📍 Lima, Perú
@@ -31,12 +31,7 @@
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=frankezcurra&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=frankezcurra&theme=tokyonight&hide_border=true" alt="Racha de contribuciones" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=frankezcurra&theme=tokyo-night&hide_border=true" alt="Gráfico de actividad" />
-</div>
-
+</div> 
 ---
 
 ### 🌐 Conéctate conmigo
@@ -59,9 +54,9 @@
 
 ---
 
-## 🛠️ Lo que estoy haciendo
+## Lo que estoy haciendo
 
 * **Desarrollando:** APIs RESTful y sistemas completos con Python, Laravel y FastAPI.
 * **Aprendiendo:** Nuevas tecnologías y nuevos lenguajes de programación.
-* **Código abierto:** Compartiendo mis proyectos y portafolio en GitHub.
+* **Código abierto:** Compartiendo mis proyectos y portafolio en GitHub y Git.
 * **Pregúntame sobre:** Python, Laravel, React, Angular, bases de datos, desarrollo web y Tailwind CSS.
