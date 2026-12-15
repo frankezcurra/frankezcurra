@@ -11,7 +11,7 @@
 
 ---
 
-### 🚀 Tecnologías principales
+### Tecnologías principales que domino
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=py,js,react,laravel,mysql,git,github,vscode,windows,html,css&perline=11" />
