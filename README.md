@@ -38,16 +38,6 @@
 
 ---
 
-### 🛠️ Tecnologías que domino
-
-| **Frontend** | **Backend** | **Bases de Datos** | **Herramientas** |
-| :---: | :---: | :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=react" width="45"/> | <img src="https://skillicons.dev/icons?i=py" width="45"/> | <img src="https://skillicons.dev/icons?i=mysql" width="45"/> | <img src="https://skillicons.dev/icons?i=git" width="45"/> |
-| <img src="https://skillicons.dev/icons?i=js" width="45"/> | <img src="https://skillicons.dev/icons?i=laravel" width="45"/> | <img src="https://skillicons.dev/icons?i=sqlite" width="45"/> | <img src="https://skillicons.dev/icons?i=github" width="45"/> |
-| <img src="https://skillicons.dev/icons?i=tailwind" width="45"/> | <img src="https://skillicons.dev/icons?i=nodejs" width="45"/> | | <img src="https://skillicons.dev/icons?i=vscode" width="45"/> |
-
----
-
 ### 🌐 Conéctate conmigo
 
 <div align="center">
