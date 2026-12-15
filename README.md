@@ -1,19 +1,62 @@
-# Hola, soy Frank Angel 
+<div align="center">
+
+# ¡Hola! Soy Frank Angel Ezcurra 👋
 
 **Desarrollador Full Stack | Creando soluciones web y APIs.**
-
 📍 Lima, Perú | 💻 Enfocado en Python, Laravel y desarrollo web.
 
-![Profile views](https://komarev.com/ghpvc/?username=frnkezcurra&label=Profile%20views&color=0e75b6&style=flat)
+[![Profile views](https://komarev.com/ghpvc/?username=frankzecurra&label=Profile%20views&color=0e75b6&style=flat)](https://github.com/frankzecurra)
 
-## Tecnologías que domino
+</div>
 
-| Frontend | Backend | Bases de Datos | Herramientas |
+---
+
+### 🚀 Tecnologías principales
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=py,js,react,laravel,mysql,git,github,vscode,windows,html,css&perline=11" />
+</div>
+
+<div align="center">
+  <a href="https://discord.com/users/TU_ID"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
+  <a href="https://wa.me/TU_NUMERO"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"></a>
+  <a href="https://youtube.com/@TU_CANAL"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
+  <a href="https://frankzecurra.github.io/"><img src="https://img.shields.io/badge/Portafolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white"></a>
+</div>
+
+---
+
+### 📊 Estadísticas de GitHub
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=frankzecurra&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=frankzecurra&theme=tokyonight&hide_border=true" alt="Racha de contribuciones" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=frankzecurra&theme=tokyo-night&hide_border=true" alt="Gráfico de actividad" />
+</div>
+
+---
+
+### 🛠️ Tecnologías que domino
+
+| **Frontend** | **Backend** | **Bases de Datos** | **Herramientas** |
 | :---: | :---: | :---: | :---: |
-| ![React](https://skillicons.dev/icons?i=react) | ![Python](https://skillicons.dev/icons?i=python) | ![MySQL](https://skillicons.dev/icons?i=mysql) | ![Git](https://skillicons.dev/icons?i=git) |
-| ![JavaScript](https://skillicons.dev/icons?i=js) | ![Laravel](https://skillicons.dev/icons?i=laravel) | ![SQLite](https://skillicons.dev/icons?i=sqlite) | ![Tailwind](https://skillicons.dev/icons?i=tailwind) |
-| ![Tailwind](https://skillicons.dev/icons?i=tailwind) | ![Node.js](https://skillicons.dev/icons?i=nodejs) | | ![FastAPI](https://skillicons.dev/icons?i=fastapi) |
+| <img src="https://skillicons.dev/icons?i=react" width="45"/> | <img src="https://skillicons.dev/icons?i=py" width="45"/> | <img src="https://skillicons.dev/icons?i=mysql" width="45"/> | <img src="https://skillicons.dev/icons?i=git" width="45"/> |
+| <img src="https://skillicons.dev/icons?i=js" width="45"/> | <img src="https://skillicons.dev/icons?i=laravel" width="45"/> | <img src="https://skillicons.dev/icons?i=sqlite" width="45"/> | <img src="https://skillicons.dev/icons?i=github" width="45"/> |
+| <img src="https://skillicons.dev/icons?i=tailwind" width="45"/> | <img src="https://skillicons.dev/icons?i=nodejs" width="45"/> | | <img src="https://skillicons.dev/icons?i=vscode" width="45"/> |
 
+---
+
+### 🌐 Conéctate conmigo
+
+<div align="center">
+  <a href="https://linkedin.com/in/frank-ezcurra-ber"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://instagram.com/zcurra_20"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
+  <a href="https://x.com/frank_ezcurra"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"></a>
+  <a href="mailto:frankzecurra771@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+</div>
 ---
 
 ## 🚀 Mis mejores repositorios
